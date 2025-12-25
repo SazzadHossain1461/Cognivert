@@ -1,0 +1,7 @@
+flask
+flask-cors
+pillow
+PyPDF2
+reportlab
+python-docx
+pdf2image
